@@ -1,0 +1,17 @@
+{
+  "id": "/R03-Merch-2Dto3D-Preview/",
+  "name": "R03 小熊猫3D预览机",
+  "short_name": "R03预览机",
+  "description": "上传设计图，在浏览器里直接生成周边制品的 3D 样机。作者：囿一九_YOKKY",
+  "lang": "zh-CN",
+  "start_url": "/R03-Merch-2Dto3D-Preview/",
+  "scope": "/R03-Merch-2Dto3D-Preview/",
+  "display": "standalone",
+  "background_color": "#F3F0EF",
+  "theme_color": "#C74E49",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
