@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.30 (2026-11-28)
+- **Current version**: V2.6.31 (2026-11-30)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.31**: Fixed videos turning black with a "Transparent" background. MP4 can’t store transparency, so transparent areas used to come out black, with black holes and streaks on semi-transparent edges and cut-outs. Now, with "Transparent" selected, "Export video" or "Record" first shows a notice, switches the background to light gray and doesn’t export yet; click again to export on light gray, or pick another background color first. For a transparent background, export GIF or PNG.
 - **V2.6.30**: Afdian is no longer used. The About button is now "Support the author" and opens Alipay / WeChat Pay QR codes, as does the "buy Yokky Bear a drink" link in the feedback popup.
 - **V2.6.29**: Fixed "It's my first time" sometimes not starting the tutorial. Browsers that had already seen some tips could get nothing; now it always plays the full tutorial from the start.
 - **V2.6.28**: Moved the voting box on the license screen to just below the "I have read and accept" checkbox, so it's easier to see.
