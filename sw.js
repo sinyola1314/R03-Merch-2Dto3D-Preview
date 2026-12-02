@@ -2,7 +2,7 @@
    网页（index.html、beta/）：先用上次缓存的版本秒开，后台去 GitHub 取最新版存起来；内容变了就通知网页提示「点此更新」。
    第一次打开（还没缓存）直接走网络；断网时用缓存。
    同一网址下的其他文件（字体、图标）：有缓存用缓存，没有就下载后存起来。别的网站的文件不管。 */
-const C='r03-v2';
+const C='r03-v3';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 /* 网页内容的指纹（SHA-1），存在「网址?__sig」下面，用来判断后台取到的是不是新版 */
