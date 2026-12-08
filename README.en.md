@@ -55,7 +55,7 @@ The English interface is new. All items, notes, messages and the tutorial are tr
 | **Exported showcase page (view only)** | |
 | ![Showcase page](docs/showpage.png) | |
 
-![Some of the supported items](docs/products.png)
+![Some of the supported items](docs/products.en.png)
 
 > Everything above was exported directly from the page. The sample character is the author's Yokky Bear. Screenshots show the Chinese interface.
 
