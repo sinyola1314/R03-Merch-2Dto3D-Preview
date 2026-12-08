@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/logo.gif" width="260" alt="R03 Yokky Bear 3D Previewer logo animation: Yokky Bear pops out of a circle"></p>
+<p align="center"><img src="docs/logo.gif" width="260" alt="R03 Yo3D logo animation: Yokky Bear pops out of a circle"></p>
 
 <p align="center"><a href="README.md">中文</a> | <b>English</b></p>
 
-# R03 Yokky Bear 3D Previewer
+# R03 Yo3D
 
 **All-in-one 2D-to-3D merch mockup toolbox**
 
@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.33 (2026-12-01)
+- **Current version**: V2.6.37 (2026-12-08)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.37**: The English name is now **Yo3D** (English interface, share text and the credit line on mockup images). The Chinese name 「R03 小熊猫3D预览机」 stays the same. No feature changes.
 - **V2.6.33**: Text in the "Install as app" instructions is no longer bold red; it now uses the normal text color for easier reading.
 - **V2.6.32**: You can now **install the previewer as an app**: a new "Install as app" button in Settings › About (Chrome / Edge install directly; on iPhone use Safari "Share › Add to Home Screen"; inside WeChat / QQ you'll be asked to open it in a browser first). After your second successful export you'll see this tip once. Once you've opened it, later visits load the copy saved on your device first, so it opens faster and works offline; when a new version is out, a tip at the bottom lets you update. Also, when an export fails (e.g. image too large, GIF / recording failed), the reason and item are logged anonymously to help fix problems; no image content is collected.
 - **V2.6.31**: Fixed videos turning black with a "Transparent" background. MP4 can’t store transparency, so transparent areas used to come out black, with black holes and streaks on semi-transparent edges and cut-outs. Now, with "Transparent" selected, "Export video" or "Record" first shows a notice, switches the background to light gray and doesn’t export yet; click again to export on light gray, or pick another background color first. For a transparent background, export GIF or PNG.
