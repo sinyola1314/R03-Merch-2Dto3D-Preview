@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.38 (2026-12-12)
+- **Current version**: V2.6.39 (2026-12-16)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.39**: Fixed books (especially thick sewn hardcovers) crashing on iPhone while turning pages: page images you have turned past are now freed right away instead of piling up; interior pages use slightly smaller images on phones; jumping many pages with the slider no longer renders every page in between. Desktop looks the same.
 - **V2.6.38**: The ⓘ in "Print settings" now suggests an image size: about 2000 px on the long side (or 300 DPI at actual size). Images over 2048 px are scaled down automatically, so bigger files won't look sharper; background images go up to 4096 px. No feature changes.
 - **V2.6.37**: The English name is now **Yo3D** (English interface, share text and the credit line on mockup images). The Chinese name 「R03 小熊猫3D预览机」 stays the same. No feature changes.
 - **V2.6.33**: Text in the "Install as app" instructions is no longer bold red; it now uses the normal text color for easier reading.
