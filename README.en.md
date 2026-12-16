@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.42 (2026-12-16)
+- **Current version**: V2.6.43 (2026-12-16)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.43**: "About" is now a white card like the other sections, with grey buttons and links instead of red; the bottom export bar gets a white background and a soft shadow so it stands apart. Features are unchanged.
 - **V2.6.42**: Layout redesign; features and usage are unchanged. Desktop: the categories (Settings, Acrylic, Badge…) move to a vertical menu on the left of the panel and stay visible while scrolling; product tabs stick to the top; each section is a white card, and a collapsed section shows its current settings after the title (e.g. "60 mm · 3 mm"). Product pages get a "Done x / y steps" progress bar, and finished sections show a check. A fixed export bar sits at the bottom of the panel (PNG / Video / More). Settings is split into "Scene content", "Interface & preferences" and "Export & settings". On phones, categories and products are one swipeable row each. The page title is now "Yo3D".
 - **V2.6.41**: The "new version" prompt now lists what changed.
 - **V2.6.40**: Added a "Device load" light in the corner of the preview: green = smooth, yellow = okay, red = heavy. Tap it to see smoothness, memory, whether the graphics card is in use, and what to do; phones also get a note for very thick books. It has a Power saving switch: slightly lower view sharpness for smoother rotation, exports not affected.
