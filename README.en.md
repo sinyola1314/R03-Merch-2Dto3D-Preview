@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.47 (2026-12-17)
+- **Current version**: V2.6.48 (2026-12-17)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.48**: The product popup now opens over the preview (left of the categories on computers, above them on phones), so it no longer covers the settings. On phones the group cards reach both screen edges and keep their rounded corners.
 - **V2.6.47**: To switch product, click the category on the left and pick from the small popup; the category shows the current product name with the category name in small text below. The top no longer sticks, so number boxes are never covered. On phones the group cards span the full width. Selected options are no longer bold, the grey is lighter, and the page background is back to the warm tone. The "Standalone / Combo / Package" choice now sits on a white card.
 - **V2.6.46**: Colours now match Gaobox, in neutral greys. Unselected options are outlined with no fill and the selected one gets a light grey fill. Group titles, subtitles and options have clearer size steps, with a small red dot before each subtitle. The "Export" group number is now a download icon.
 - **V2.6.45**: Only two colour modes now, Day and Night (the old red-white mode becomes Day); Day uses a very light warm pink fill. The section bar shows the group name right where its line is, and sits on the left on phones. Fixed some checkbox rows not lining up.
