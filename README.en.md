@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.43 (2026-12-16)
+- **Current version**: V2.6.44 (2026-12-17)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.44**: Settings tidy-up. Numbers now use a narrow box; tap it for a scrollable list (mouse wheel on desktop, drag on phone). Only "see the effect" settings like opacity, ink and lighting keep sliders. Tap "mm" to show cm / m / inches (display only). Dielines all live in "Size & dieline" with duplicate upload buttons removed; size fields sit two per row and line up. "My presets" starts collapsed and you can collapse / expand all groups at the top. At the top of each item you can pick "Standalone / Combo: inside packaging / Combo packaging", and any paper item can now be packaging; "Combo" moved under "Settings" on the left and shows a count. A new section bar (under the categories on desktop, on the right while scrolling on phone) lets you jump between groups. Less brand red overall. Features and saved settings are unchanged.
 - **V2.6.43**: "About" is now a white card like the other sections, with grey buttons and links instead of red; the bottom export bar gets a white background and a soft shadow so it stands apart. Features are unchanged.
 - **V2.6.42**: Layout redesign; features and usage are unchanged. Desktop: the categories (Settings, Acrylic, Badge…) move to a vertical menu on the left of the panel and stay visible while scrolling; product tabs stick to the top; each section is a white card, and a collapsed section shows its current settings after the title (e.g. "60 mm · 3 mm"). Product pages get a "Done x / y steps" progress bar, and finished sections show a check. A fixed export bar sits at the bottom of the panel (PNG / Video / More). Settings is split into "Scene content", "Interface & preferences" and "Export & settings". On phones, categories and products are one swipeable row each. The page title is now "Yo3D".
 - **V2.6.41**: The "new version" prompt now lists what changed.
