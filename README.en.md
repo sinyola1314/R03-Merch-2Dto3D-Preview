@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.49 (2026-12-18)
+- **Current version**: V2.6.50 (2026-12-18)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -91,7 +91,7 @@ General features:
 
 ### Books
 
-- Perfect binding, sewn perfect binding, saddle stitch, art book, novel (optional dust jacket), hardcover, sewn hardcover, lay-flat hardcover, exposed-spine sewn, spiral, stab binding, accordion (hardcover folding book).
+- Perfect binding, double-cover perfect-bound novel, sewn perfect binding, saddle stitch, art book, hardcover, sewn hardcover, lay-flat hardcover, exposed-spine sewn, spiral, stab binding, accordion (hardcover folding book).
 - The gutter curves when open (flatter for sewn and lay-flat); hardcovers have rounded spines; weight estimates per copy and per batch.
 - Size presets: A6 pocket, B6, 32mo, large 32mo, A5, B5, 16mo, A4, square 210, or custom.
 - Upload interior pages as PDF, covers as PDF (spread / single pages) or images, or use the first and last interior pages as covers.
@@ -99,7 +99,7 @@ General features:
 - Interior papers listed separately for text books and art books; paper, cover paper and lamination affect spine thickness and feel. Turn pages by hand or automatically, and export page-turning videos.
 - **Spine & edges**: spine size and cover spread size calculated from page count and paper; separate spine image; gold, silver, solid or image edge painting; thread color for exposed-spine sewing.
 - **Obi band**: upload the band image and a custom die line; coated, matte, tracing or pearl paper; optional flaps; flat length calculated automatically.
-- **Novel dust jacket**: take the jacket off and put it back on; foil / emboss / UV / reverse on the jacket; flat length calculated automatically.
+- **Double-cover perfect-bound novel**: always includes a removable outer jacket; inner and outer paper stocks are selected separately. Upload the outer cover front or spread in "2 Book files"; foil / emboss / UV / reverse are supported, and the spread length is calculated automatically.
 - **Display angles**: standing · front, standing · spine, lying · from above, lying · jacket open, with matching pose, light and shadow in one click (works for web covers too).
 - **Hardcover details**: board thickness and overhang, hinge grooves near the spine; jacket and obi flaps wrap around the cover edges.
 - PDFs are read only in your browser; the PDF reader (pdf.js) is loaded online once.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.50**: The double-cover novel always has an outer jacket. Inner and outer paper choices are now under "1 Size & binding"; outer cover images are under "2 Book files". Renamed the item "Double-cover perfect-bound novel".
 - **V2.6.48**: The product popup now opens over the preview (left of the categories on computers, above them on phones), so it no longer covers the settings. On phones the group cards reach both screen edges and keep their rounded corners.
 - **V2.6.47**: To switch product, click the category on the left and pick from the small popup; the category shows the current product name with the category name in small text below. The top no longer sticks, so number boxes are never covered. On phones the group cards span the full width. Selected options are no longer bold, the grey is lighter, and the page background is back to the warm tone. The "Standalone / Combo / Package" choice now sits on a white card.
 - **V2.6.46**: Colours now match Gaobox, in neutral greys. Unselected options are outlined with no fill and the selected one gets a light grey fill. Group titles, subtitles and options have clearer size steps, with a small red dot before each subtitle. The "Export" group number is now a download icon.
