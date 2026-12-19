@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.50 (2026-12-18)
+- **Current version**: V2.6.51 (2026-12-19)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.6.51**: Updated navigation and export controls. Rename files in the export preview and save a transparent product PNG.
 - **V2.6.50**: The double-cover novel always has an outer jacket. Inner and outer paper choices are now under "1 Size & binding"; outer cover images are under "2 Book files". Renamed the item "Double-cover perfect-bound novel".
 - **V2.6.48**: The product popup now opens over the preview (left of the categories on computers, above them on phones), so it no longer covers the settings. On phones the group cards reach both screen edges and keep their rounded corners.
 - **V2.6.47**: To switch product, click the category on the left and pick from the small popup; the category shows the current product name with the category name in small text below. The top no longer sticks, so number boxes are never covered. On phones the group cards span the full width. Selected options are no longer bold, the grey is lighter, and the page background is back to the warm tone. The "Standalone / Combo / Package" choice now sits on a white card.
