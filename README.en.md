@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.6.51 (2026-12-19)
+- **Current version**: V2.8 (2026-12-20)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -250,6 +250,8 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 
 <details>
 <summary>Recent versions</summary>
+
+- **V2.8** — Depth blocks, jelly acrylic, dual views, light projection, movable stand components, book page turns and PSD import. [Full announcement in Chinese](README.md#v28).
 
 - **V2.6.51**: Updated navigation and export controls. Rename files in the export preview and save a transparent product PNG.
 - **V2.6.50**: The double-cover novel always has an outer jacket. Inner and outer paper choices are now under "1 Size & binding"; outer cover images are under "2 Book files". Renamed the item "Double-cover perfect-bound novel".
