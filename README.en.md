@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.8 (2026-12-20)
+- **Current version**: V2.9 (2026-12-22)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -251,6 +251,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.9** — Scroll mockups, Live Photo export with cover selection, editable size card titles and new mouse and touch controls.
 - **V2.8** — Depth blocks, jelly acrylic, dual views, light projection, movable stand components, book page turns and PSD import. [Full announcement in Chinese](README.md#v28).
 
 - **V2.6.51**: Updated navigation and export controls. Rename files in the export preview and save a transparent product PNG.
