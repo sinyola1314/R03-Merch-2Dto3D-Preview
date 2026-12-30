@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.9.3 (2026-12-30)
+- **Current version**: V2.9.4 (2026-12-30)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -196,8 +196,6 @@ Plans may change based on feedback.
 
 ## License
 
-This tool is licensed under [CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). See [LICENSE.md](LICENSE.md).
-
 - **What you make: everything you create with this tool can be used in commercial projects for free. When you publish it, please credit the mockup source or the author's name.**
 - **Privacy**: your images are processed only in your browser. The public version has no cloud service yet, so nothing you make is stored.
 - **NonCommercial use and sharing of the tool**: except for the original author, no one may sell this tool or a modified version, or include it in anything paid, including as a bonus.
@@ -251,6 +249,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.9.4** — The standalone edition now summarizes commercial use, credit and redistribution on the welcome screen and in About.
 - **V2.9.3** — Uploading a background or selecting an aspect ratio now centers the canvas and fits it to the preview without cropping. Drag a corner to resize it. Manual recordings and automatic MP4 exports now use the same color conversion to reduce washed-out highlights.
 - **V2.9.2** — Drag empty areas of the color picker to move it. Sample the preview when the system eyedropper is unavailable. Choose opening or closing motion for scroll MP4 and GIF exports. Live Photo export is paused because the MOV files are not reliably recognized as Live Photos.
 - **V2.9.1** — Restored sliders with snapping, finer control at low values and a two-column layout in wider panels. Fixed print-layer watermarks on scroll artwork, mounting images and back images.
