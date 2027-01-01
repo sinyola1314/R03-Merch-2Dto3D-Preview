@@ -12,7 +12,7 @@ Turn your PNG designs into 3D merch mockups you can spin around: acrylic charms,
 
 - **Use online**: https://sinyola1314.github.io/R03-Merch-2Dto3D-Preview/?lang=en
 - **Use offline**: download `index.html` from this repository and double-click it to open in your browser. No internet and no installation needed.
-- **Current version**: V2.9.4 (2026-12-30)
+- **Current version**: V2.10 (2027-01-01)
 - **Author**: YOKKY (囿一九_YOKKY)
 
 > Your images are processed only in your own browser and are never uploaded to any server. The page doesn't save images or settings either: refreshing or closing it clears everything, so export in time.
@@ -249,6 +249,7 @@ Foil colors reference the Zhencai Gold Foil / Jinsui / Xingyu swatch books, laid
 <details>
 <summary>Recent versions</summary>
 
+- **V2.10** — Upload a full spread dieline or select a page to give it its own outline. Add pages from the page selector. Clear a page dieline to restore the spread outline. In Settings → Background, import your own image or browse backdrops on Taobao.
 - **V2.9.4** — The standalone edition now summarizes commercial use, credit and redistribution on the welcome screen and in About.
 - **V2.9.3** — Uploading a background or selecting an aspect ratio now centers the canvas and fits it to the preview without cropping. Drag a corner to resize it. Manual recordings and automatic MP4 exports now use the same color conversion to reduce washed-out highlights.
 - **V2.9.2** — Drag empty areas of the color picker to move it. Sample the preview when the system eyedropper is unavailable. Choose opening or closing motion for scroll MP4 and GIF exports. Live Photo export is paused because the MOV files are not reliably recognized as Live Photos.
