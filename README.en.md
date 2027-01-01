@@ -198,8 +198,9 @@ Plans may change based on feedback.
 
 - **What you make: everything you create with this tool can be used in commercial projects for free. When you publish it, please credit the mockup source or the author's name.**
 - **Privacy**: your images are processed only in your browser. The public version has no cloud service yet, so nothing you make is stored.
-- **NonCommercial use and sharing of the tool**: except for the original author, no one may sell this tool or a modified version, or include it in anything paid, including as a bonus.
-- **The tool itself**: you may use, copy, share and modify it for free. Modified versions must be released under the same license and credit the original author "囿一九_YOKKY".
+- **The tool itself**: The tool is free to use, including offline use. The full project and core implementation are closed source. Republishing, selling or bundling the tool or its modifications in paid products, or reverse extraction of protected implementations requires the author's permission, except as permitted by law.
+- **Developer resources**: The basic rendering SDK is freely available. Redistribution must retain attribution and remain publicly available free of charge, subject to the SDK's separate license. [Get the SDK](developer/)
+- **Historical licensing**: Historical licensing: CC-licensed versions up to and including V1.5.5 retain CC BY-NC-SA 4.0. Rights previously lawfully obtained remain unaffected. [Full license](LICENSE.md)
 
 The sample character images in the page are © 囿一九_YOKKY and are used only as demos for this tool.
 
@@ -216,7 +217,7 @@ If the Chinese and English versions of this README differ, the Chinese version (
 
 ## Contributing
 
-Since V1.5.5 the source code is no longer public. You can still help:
+The original project source is no longer provided after V1.5.5; the basic rendering SDK is now freely available. You can still help:
 
 - Report problems, share real-product comparison photos, suggest new item types, or improve the English wording: open an [Issue](https://github.com/sinyola1314/R03-Merch-2Dto3D-Preview/issues).
 - Developers who'd like to take part, please contact the author first.

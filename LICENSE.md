@@ -1,31 +1,21 @@
-# 授权协议
+# R03 小熊猫预览机 · 使用许可
 
-R03 周边 3D 样机
-Copyright © 2026 囿一九_YOKKY
+Copyright © 2026–2027 囿一九_YOKKY。保留未明确授予的权利。
 
-本作品采用 **知识共享 署名-非商业性使用-相同方式共享 4.0 国际 许可协议（CC BY-NC-SA 4.0）** 进行许可。
+## 当前协议（V2.10，自本次协议公布起适用）
 
-This work is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License**.
+- **免费使用**：允许免费使用本工具，包括本地离线使用；渲染产出可免费用于商业项目，发布时请注明样机来源或作者名。
+- **软件本体**：完整工程及核心实现不开放源码。未经作者许可，不得重新发布、收费转售、将本体或改版纳入收费项目，或逆向提取受保护的实现；法律另有规定的除外。
+- **开发者资源**：基础渲染 SDK 免费公开，二次发布须保留署名并免费向公众开放，详见 [SDK 独立许可](developer/LICENSE.md)。
+- **示例素材**：网页内的示例角色图版权归囿一九_YOKKY 所有，仅供本工具演示使用。
 
-- 协议摘要（中文）：https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans
-- 协议全文（中文）：https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
-- Legal code (English): https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+## 历史授权
 
-## 署名方式
+V1.5.5 及以前按 CC BY-NC-SA 4.0 发布的版本继续适用[原协议](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans)。此前已经合法取得的其他授权（包括已按 CC 许可提供的内容）不受本协议影响。新协议不追溯撤销或限制既有权利。
 
-分发本工具或修改版时，请保留以下信息：
+## English summary
 
-- 作品名称：R03 周边 3D 样机
-- 作者：囿一九_YOKKY
-- 协议：CC BY-NC-SA 4.0，并附上协议链接
-- 如果做过修改，请说明
-
-## 作者的补充说明
-
-- 除原作者外，任何人不得出售本工具或修改版，也不得把本工具作为收费项目的一部分或赠品。
-- 用本工具做出的产出内容，可免费用于商业项目，发布时请注明样机来源（R03 小熊猫3D预览机）或作者名（囿一九_YOKKY）。
-- 工具的修改版必须以同样的协议发布，并注明原作者「囿一九_YOKKY」。
-- 网页内的示例角色图版权归 囿一九_YOKKY 所有，仅作为本工具的演示图使用。
+Effective from the publication of these terms for V2.10. The tool is free to use, including offline use. Commercial use of rendered outputs is permitted with attribution upon publication. The full project and core implementation are closed source; republication, paid resale, inclusion in paid products, and reverse extraction of protected implementations require permission, except as permitted by law. The [basic SDK](developer/LICENSE.md) has its own free public license. Sample artwork is for demonstration only. CC-licensed versions up to and including V1.5.5 retain [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en); previously lawfully granted rights remain unaffected.
 
 ## 第三方组件
 
@@ -74,3 +64,8 @@ This work is licensed under the **Creative Commons Attribution-NonCommercial-Sha
     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE.
+
+- qrcode-generator 1.4.4：MIT License，Copyright © 2009 Kazuhiko Arase。
+- Nunito（英文界面字体）：SIL Open Font License 1.1；许可证见 [fonts/OFL.txt](fonts/OFL.txt)。
+
+第三方组件按各自许可证提供，本协议不限制其授权权利。
